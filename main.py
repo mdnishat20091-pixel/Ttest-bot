@@ -6,7 +6,7 @@ from datetime import datetime
 from urllib.parse import urljoin
 
 # ═══════════════════════ CONFIG ═══════════════════════
-TOKEN = os.environ.get("9278048796:8841198869:AAHqBTGIeQCxIdTE29jymIhlKwZ4IyCwn7A", "")
+TOKEN = os.environ.get("8841198869:AAHqBTGIeQCxIdTE29jymIhlKwZ4IyCwn7A")
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 FILE_URL = f"https://api.telegram.org/file/bot{TOKEN}/"
 OWNER_ID = 6286208795
