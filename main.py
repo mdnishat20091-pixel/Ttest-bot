@@ -23,7 +23,7 @@ TOKEN = "8880142216:AAGu5sY7f9KjMtJfZ5Bhdp0bvF5VpBXBx3U"
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 FILE_URL = f"https://api.telegram.org/file/bot{TOKEN}/"
 
-OWNER_ID = 6864909537
+OWNER_ID = 6286208795
 BOT_USERNAME = "Xeo_OTP_V1_BoT"
 DB_FILE = "bot_data.json"
 
