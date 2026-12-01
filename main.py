@@ -10,7 +10,7 @@ TOKEN = os.environ.get("9278048796:8841198869:AAHqBTGIeQCxIdTE29jymIhlKwZ4IyCwn7
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 FILE_URL = f"https://api.telegram.org/file/bot{TOKEN}/"
 OWNER_ID = 6286208795
-BOT_USERNAME = ""
+BOT_USERNAME = "@Bkgjgsubot"
 DB_FILE = "bot_data.json"
 SQLITE_FILE = "bot_data.db"
 
