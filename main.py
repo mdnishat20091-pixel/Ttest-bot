@@ -6,10 +6,10 @@ from datetime import datetime
 from urllib.parse import urljoin
 
 # ═══════════════════════ CONFIG ═══════════════════════
-TOKEN = os.environ.get("BOT_TOKEN", "8880142216:AAGu5sY7f9KjMtJfZ5Bhdp0bvF5VpBXBx3U")
+TOKEN = os.environ.get("BOT_TOKEN", "9233594344:AAGEP-g3Vv3QH0QqJ3JforB1pxyK5pYLkTI")
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 FILE_URL = f"https://api.telegram.org/file/bot{TOKEN}/"
-OWNER_ID = 8621430040
+OWNER_ID = 6286208795
 BOT_USERNAME = ""
 # Persistent data folder. On Railway: add a Volume (mount path /data) and set the variable DATA_DIR=/data
 DATA_DIR = os.environ.get("DATA_DIR", "").strip()
