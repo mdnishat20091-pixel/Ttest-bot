@@ -7,10 +7,10 @@ from urllib.parse import urljoin
 from http.cookiejar import DefaultCookiePolicy
 
 # ═══════════════════════ CONFIG ═══════════════════════
-TOKEN = os.environ.get("BOT_TOKEN", "8880142216:AAGu5sY7f9KjMtJfZ5Bhdp0bvF5VpBXBx3U")
+TOKEN = os.environ.get("BOT_TOKEN", "9233594344:AAFVNa1P--sxmaziJ11LxTE0qKnWq9dGchQ")
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 FILE_URL = f"https://api.telegram.org/file/bot{TOKEN}/"
-OWNER_ID = 8621430040
+OWNER_ID = 6864909537
 BOT_USERNAME = ""
 DB_FILE = "bot_data.json"
 SQLITE_FILE = "bot_data.db"
